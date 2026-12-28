@@ -1,4 +1,5 @@
 name: ISO collision
+# Repeat control after both repos have seeded their own caches.
 on:
   workflow_dispatch:
 permissions:
